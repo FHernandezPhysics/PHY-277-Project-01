@@ -1,3 +1,3 @@
 # PHY 277 Project 01
-## General
-This project implements a basic feedforward neural network (FNN) to learn an XOR gate. It is organized around reusable vector and matrix classes and loss functions (ReLU, Sigmoid and Tanh)
+
+This project implements a basic feedforward neural network (FNN) to learn an XOR gate. It is organized around reusable vector and matrix classes and activation functions (ReLU, Sigmoid and Tanh). The folder libProject01 contains the header files and implementations for the vector and matrix classes, loss function, network architecture, layer design, and activation functions. The folder tests contains tests for the general layer class, the linear layers, the loss function, the matrix class, the network itself, and the vector class. The file mainXor.cpp contains the full model.
