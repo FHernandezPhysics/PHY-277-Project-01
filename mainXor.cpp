@@ -31,7 +31,7 @@ int main() {
     network.AddLayer(new LinearLayer(2, 1, 43));
     network.AddLayer(new Sigmoid);
 
-    const double finalLoss = network.Train(examples, truth, 20000, 0.1);
+    const double finalLoss = network.Train(examples, truth, 50000, 0.1);
     std::cout << std::fixed << std::setprecision(6)
               << "Final average loss: " << finalLoss << "\n\n";
 
